@@ -926,6 +926,7 @@ A collection of creators who cover topics related to low-level programming.
 - **[Daniel Hirsch](https://www.youtube.com/@HirschDaniel)**
 - **[Dave Churchill](https://www.youtube.com/@DaveChurchill)**
 - **[Dave's Garage](https://www.youtube.com/@DavesGarage)**
+- **[dr Jonas Birch](https://www.youtube.com/@dr-Jonas-Birch)**
 - **[dustmite](https://www.youtube.com/@dustmite-c)**
 
 **E**
